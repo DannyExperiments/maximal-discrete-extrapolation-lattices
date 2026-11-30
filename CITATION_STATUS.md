@@ -1,3 +1,3 @@
-# Citation status
+# Citation
 
-Private candidate. Citation metadata uses the manuscript title and project identity. No DOI is assigned here.
+DannyExperiments, version 1.0.0. [Version DOI](https://doi.org/10.5281/zenodo.24666165).
