@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Private candidate. Contact DannyExperiments before distribution."
+title: "Maximal discrete extrapolation lattices"
+authors:
+  - name: "DannyExperiments"
+type: software
+version: 0.1.0
+keywords:
+  - fixed-parameter extrapolation
+  - maximal discrete sets
+  - imaginary quadratic integer rings
+  - lattice generation
+  - Bernstein polynomial realization

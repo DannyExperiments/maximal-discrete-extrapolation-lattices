@@ -1,0 +1,8 @@
+README.md: OK
+PROOF.md: OK
+verify.py: OK
+REPLAY.txt: OK
+degree-3.csv: OK
+degree-4.csv: OK
+degree 3: 212 candidates; 144 accepted; endpoint counts [((0, 0), 30), ((0, 1), 42), ((1, 0), 42), ((1, 1), 30)]; 50 pass at 3; maximum depth 46; extremizers [(0, 7, -19, 13), (0, 8, -20, 13), (1, -8, 20, -13), (1, -7, 19, -13)]
+degree 4: 13392 candidates; 6714 accepted; endpoint counts [((0, 0), 1935), ((0, 1), 1422), ((1, 0), 1422), ((1, 1), 1935)]; 6564 pass at 256; maximum depth 5284; extremizers [(0, 9, -47, 81, -43), (0, 14, -62, 91, -43), (1, -14, 62, -91, 43), (1, -9, 47, -81, 43)]

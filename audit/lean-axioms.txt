@@ -1,0 +1,2 @@
+'ExtrapolationLattices.trace_norm_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtrapolationLattices.discriminants' depends on axioms: [propext, Classical.choice, Quot.sound]

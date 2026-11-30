@@ -1,0 +1,5 @@
+.lake/
+__pycache__/
+ci-paper/
+/paper/*.log
+/paper/*.blg

@@ -1,0 +1,7 @@
+name = "maximalDiscreteExtrapolationLattices"
+version = "0.1.0"
+defaultTargets = ["NormPairs"]
+
+[[lean_lib]]
+name = "NormPairs"
+srcDir = "formal"
